@@ -1,0 +1,10 @@
+*.env
+# API 키 파일 제외
+backend/touch.env
+.env
+
+# 라이브러리 제외
+node_modules/
+
+# 기타 OS 파일
+.DS_Store
